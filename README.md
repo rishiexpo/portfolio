@@ -1,34 +1,39 @@
-# Rishikesh Raj — Personal Portfolio
+# Rishikesh Raj · Developer Portfolio
 
-A responsive, dark blue-tech portfolio introducing my work and learning journey as a Full Stack Developer.
+[Live portfolio](https://rishiexpo.github.io/portfolio/) · [GitHub profile](https://github.com/rishiexpo) · [Interactive projects](https://rishiexpo.github.io/portfolio/projects/)
 
-## Built with
+Rishikesh Raj (`rishiexpo`) is an IIT Patna B.Sc. Computer Science and Data Analytics student, aspiring software developer, and former QA Engineer intern at Yuktisoft (August 2025 – February 2026). This portfolio showcases development practice and existing projects.
 
-- Semantic HTML
-- CSS (responsive layout, custom visual system, reduced-motion support)
-- Vanilla JavaScript
+## Interactive projects
 
-## Portfolio sections
+| Project | Demo | Source | Concepts |
+| --- | --- | --- | --- |
+| Calculator | [Try it](https://rishiexpo.github.io/portfolio/projects/calculator/) | [Code](projects/calculator/) | Parsing, arithmetic, events |
+| Project Portfolio Manager | [Try it](https://rishiexpo.github.io/portfolio/projects/portfolio-manager/) | [Code](projects/portfolio-manager/) | CRUD, filtering, local storage |
+| Expense Tracker | [Try it](https://rishiexpo.github.io/portfolio/projects/expense-tracker/) | [Code](projects/expense-tracker/) | Forms, validation, totals, local storage |
+| JavaScript Quiz | [Try it](https://rishiexpo.github.io/portfolio/projects/js-quiz/) | [Code](projects/js-quiz/) | Arrays, DOM updates, state |
 
-- Introduction and personal approach
-- Selected projects: CampusHub and NexaCore Technologies
-- Development, data visualization, and QA/testing toolkit
-- QA Engineer internship experience at Yuktisoft
-- GitHub contact
+These AI-assisted starter projects are intended for code review, learning and further development. They run in the browser and do not use a backend or collect personal data.
 
-## Run locally
+## Existing projects
 
-1. Clone this repository:
-   `git clone https://github.com/Rishi85210/portfolio.git`
-2. Open the project folder.
-3. Open `index.html` in your browser.
+- [CampusHub](https://github.com/rishiexpo/campus_hub) — campus-focused platform concept.
+- [NexaCore Technologies](https://github.com/rishiexpo/nexacore-technologies) — company website concept.
 
-No build step or package installation is required.
+## Getting started
 
-## Personalization notes
+```bash
+git clone https://github.com/rishiexpo/portfolio.git
+cd portfolio
+python -m http.server 8000
+```
 
-The portfolio focuses on the technologies and experience currently represented in my projects and profile. Add verified live demo links, a professional email address, and any additional experience before using it as a formal job application portfolio.
+Open `http://localhost:8000`. The static demos require no package installation. Node.js 18+ can run the calculator tests with `node --test tests/calculator.test.mjs`.
 
----
+## Hosting
 
-Built with curiosity and care by [Rishikesh Raj](https://github.com/Rishi85210).
+Designed for GitHub Pages from the repository root. The static site has semantic HTML, responsive CSS, JavaScript, search-friendly metadata and a sitemap. The existing portfolio assistant has a local knowledge mode; any optional generative backend must be configured securely, never with private keys in this repository.
+
+## Contact
+
+[GitHub: @rishiexpo](https://github.com/rishiexpo).

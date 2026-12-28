@@ -20,7 +20,7 @@ document.querySelector("#year").textContent = new Date().getFullYear();
 (() => {
   const profile = {
     name: "Rishikesh Raj",
-    role: "Full Stack Developer",
+    role: "Aspiring Software Developer / IIT Patna student",
     location: "India",
     intro: "Rishikesh is a developer who enjoys turning ideas into useful digital experiences. His interests span frontend experiences, backend logic, and software quality. His QA experience helps him think about edge cases, test assumptions, and build with reliability in mind.",
     skills: {
@@ -30,12 +30,13 @@ document.querySelector("#year").textContent = new Date().getFullYear();
       workflow: ["Git", "GitHub", "MS Word", "Problem Solving"]
     },
     projects: [
-      { name: "CampusHub", description: "A campus-focused platform concept bringing student resources, discussions, doubts, and task tracking into one place.", technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase"], url: "https://github.com/Rishi85210/campus_hub" },
-      { name: "NexaCore Technologies", description: "A responsive company-style website concept focused on clean layout, clear messaging, and a polished digital presence.", technologies: ["HTML", "CSS", "JavaScript"], url: "https://github.com/Rishi85210/nexacore-technologies" }
+      { name: "CampusHub", description: "A campus-focused platform concept bringing student resources, discussions, doubts, and task tracking into one place.", technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase"], url: "https://github.com/rishiexpo/campus_hub" },
+      { name: "NexaCore Technologies", description: "A responsive company-style website concept focused on clean layout, clear messaging, and a polished digital presence.", technologies: ["HTML", "CSS", "JavaScript"], url: "https://github.com/rishiexpo/nexacore-technologies" },
+      { name: "JavaScript Practice Projects", description: "AI-assisted starter projects: calculator, project portfolio manager, expense tracker and JavaScript quiz.", technologies: ["HTML", "CSS", "JavaScript"], url: "https://rishiexpo.github.io/portfolio/projects/" }
     ],
     experience: "QA Engineer Intern at Yuktisoft. Worked with Jira for issue tracking, Selenium for browser automation, Postman for API testing, and Excel and MS Word for documentation and workflow support. The internship involved learning software quality practices and viewing products from a user's perspective.",
     focus: "Growing as a Full Stack Developer by building practical projects, deepening React and Next.js skills, and bringing a quality-first mindset into development.",
-    github: "https://github.com/Rishi85210",
+    github: "https://github.com/rishiexpo",
     linkedin: "https://www.linkedin.com/in/rishikeshraj2"
   };
 

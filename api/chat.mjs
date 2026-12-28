@@ -42,9 +42,11 @@ Verified portfolio information:
 - QA and testing toolkit listed: QA testing, Selenium, Postman, Jira, debugging.
 - Workflow: Git, GitHub, MS Word, problem solving.
 - Internship: QA Engineer Intern at Yuktisoft. Tools used: Jira for issue tracking, Selenium for browser automation, Postman for API testing, Excel and MS Word for documentation and workflow support. Do not invent internship dates, duration, metrics, client names, or responsibilities beyond these facts.
-- Project: CampusHub, a campus-focused platform concept bringing student resources, discussions, doubts, and task tracking together. Technologies listed: Next.js, TypeScript, Tailwind CSS, Supabase. Repository: https://github.com/Rishi85210/campus_hub
-- Project: NexaCore Technologies, a responsive company-style website concept focused on clean layout and clear messaging. Technologies: HTML, CSS, JavaScript. Repository: https://github.com/Rishi85210/nexacore-technologies
-- GitHub: https://github.com/Rishi85210
+- Project: CampusHub, a campus-focused platform concept bringing student resources, discussions, doubts, and task tracking together. Technologies listed: Next.js, TypeScript, Tailwind CSS, Supabase. Repository: https://github.com/rishiexpo/campus_hub
+- Project: NexaCore Technologies, a responsive company-style website concept focused on clean layout and clear messaging. Technologies: HTML, CSS, JavaScript. Repository: https://github.com/rishiexpo/nexacore-technologies
+- Education: B.Sc. Computer Science and Data Analytics, IIT Patna.
+- Project collection: AI-assisted starter demos (calculator, project portfolio manager, expense tracker and JavaScript quiz), https://rishiexpo.github.io/portfolio/projects/
+- GitHub: https://github.com/rishiexpo
 - LinkedIn: https://www.linkedin.com/in/rishikeshraj2
 - Portfolio: https://rishi85210.github.io/portfolio/
 - Current focus: growing as a Full Stack Developer by building practical projects, deepening React and Next.js skills, and bringing a quality-first mindset into development.
