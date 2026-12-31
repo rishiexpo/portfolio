@@ -32,7 +32,7 @@ document.querySelector("#year").textContent = new Date().getFullYear();
     projects: [
       { name: "CampusHub", description: "A campus-focused platform concept bringing student resources, discussions, doubts, and task tracking into one place.", technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase"], url: "https://github.com/rishiexpo/campus_hub" },
       { name: "NexaCore Technologies", description: "A responsive company-style website concept focused on clean layout, clear messaging, and a polished digital presence.", technologies: ["HTML", "CSS", "JavaScript"], url: "https://github.com/rishiexpo/nexacore-technologies" },
-      { name: "JavaScript Practice Projects", description: "AI-assisted starter projects: calculator, project portfolio manager, expense tracker and JavaScript quiz.", technologies: ["HTML", "CSS", "JavaScript"], url: "https://rishiexpo.github.io/portfolio/projects/" }
+      { name: "JavaScript Practice Projects", description: "AI-assisted starter projects: calculator, project portfolio manager, expense tracker and JavaScript quiz.", technologies: ["HTML", "CSS", "JavaScript"], url: "https://rishiexpo.me/projects/" }
     ],
     experience: "QA Engineer Intern at Yuktisoft. Worked with Jira for issue tracking, Selenium for browser automation, Postman for API testing, and Excel and MS Word for documentation and workflow support. The internship involved learning software quality practices and viewing products from a user's perspective.",
     focus: "Growing as a Full Stack Developer by building practical projects, deepening React and Next.js skills, and bringing a quality-first mindset into development.",

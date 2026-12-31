@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://rishiexpo.github.io/portfolio/</loc></url>
-  <url><loc>https://rishiexpo.github.io/portfolio/projects/</loc></url>
-  <url><loc>https://rishiexpo.github.io/portfolio/projects/calculator/</loc></url>
-  <url><loc>https://rishiexpo.github.io/portfolio/projects/portfolio-manager/</loc></url>
-  <url><loc>https://rishiexpo.github.io/portfolio/projects/expense-tracker/</loc></url>
-  <url><loc>https://rishiexpo.github.io/portfolio/projects/js-quiz/</loc></url>
+  <url><loc>https://rishiexpo.me/</loc></url>
+  <url><loc>https://rishiexpo.me/projects/</loc></url>
+  <url><loc>https://rishiexpo.me/projects/calculator/</loc></url>
+  <url><loc>https://rishiexpo.me/projects/portfolio-manager/</loc></url>
+  <url><loc>https://rishiexpo.me/projects/expense-tracker/</loc></url>
+  <url><loc>https://rishiexpo.me/projects/js-quiz/</loc></url>
 </urlset>

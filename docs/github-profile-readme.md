@@ -6,7 +6,7 @@ I’m developing my programming and full-stack skills through hands-on projects.
 
 ## Portfolio
 
-[Website](https://rishiexpo.github.io/portfolio/) · [Interactive projects](https://rishiexpo.github.io/portfolio/projects/)
+[Website](https://rishiexpo.me/) · [Interactive projects](https://rishiexpo.me/projects/)
 
 ## Projects
 
@@ -14,10 +14,10 @@ I’m developing my programming and full-stack skills through hands-on projects.
 | --- | --- | --- |
 | CampusHub | Student-focused campus platform concept | [Repository](https://github.com/rishiexpo/campus_hub) |
 | NexaCore Technologies | Responsive company website concept | [Repository](https://github.com/rishiexpo/nexacore-technologies) |
-| Calculator | Arithmetic parser and keyboard controls | [Demo](https://rishiexpo.github.io/portfolio/projects/calculator/) · [Source](https://github.com/rishiexpo/portfolio/tree/main/projects/calculator) |
-| Project Portfolio Manager | CRUD, search, progress tracking | [Demo](https://rishiexpo.github.io/portfolio/projects/portfolio-manager/) · [Source](https://github.com/rishiexpo/portfolio/tree/main/projects/portfolio-manager) |
-| Expense Tracker | Local transaction history and totals | [Demo](https://rishiexpo.github.io/portfolio/projects/expense-tracker/) · [Source](https://github.com/rishiexpo/portfolio/tree/main/projects/expense-tracker) |
-| JavaScript Quiz | Interactive practice with scoring | [Demo](https://rishiexpo.github.io/portfolio/projects/js-quiz/) · [Source](https://github.com/rishiexpo/portfolio/tree/main/projects/js-quiz) |
+| Calculator | Arithmetic parser and keyboard controls | [Demo](https://rishiexpo.me/projects/calculator/) · [Source](https://github.com/rishiexpo/portfolio/tree/main/projects/calculator) |
+| Project Portfolio Manager | CRUD, search, progress tracking | [Demo](https://rishiexpo.me/projects/portfolio-manager/) · [Source](https://github.com/rishiexpo/portfolio/tree/main/projects/portfolio-manager) |
+| Expense Tracker | Local transaction history and totals | [Demo](https://rishiexpo.me/projects/expense-tracker/) · [Source](https://github.com/rishiexpo/portfolio/tree/main/projects/expense-tracker) |
+| JavaScript Quiz | Interactive practice with scoring | [Demo](https://rishiexpo.me/projects/js-quiz/) · [Source](https://github.com/rishiexpo/portfolio/tree/main/projects/js-quiz) |
 
 The JavaScript starter demos are AI-assisted learning projects.
 

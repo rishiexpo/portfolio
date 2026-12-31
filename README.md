@@ -1,6 +1,6 @@
 # Rishikesh Raj · Developer Portfolio
 
-[Live portfolio](https://rishiexpo.github.io/portfolio/) · [GitHub profile](https://github.com/rishiexpo) · [Interactive projects](https://rishiexpo.github.io/portfolio/projects/)
+[Live portfolio](https://rishiexpo.me/) · [GitHub profile](https://github.com/rishiexpo) · [Interactive projects](https://rishiexpo.me/projects/)
 
 Rishikesh Raj (`rishiexpo`) is an IIT Patna B.Sc. Computer Science and Data Analytics student, aspiring software developer, and former QA Engineer intern at Yuktisoft (August 2025 – February 2026). This portfolio showcases development practice and existing projects.
 
@@ -8,10 +8,10 @@ Rishikesh Raj (`rishiexpo`) is an IIT Patna B.Sc. Computer Science and Data Anal
 
 | Project | Demo | Source | Concepts |
 | --- | --- | --- | --- |
-| Calculator | [Try it](https://rishiexpo.github.io/portfolio/projects/calculator/) | [Code](projects/calculator/) | Parsing, arithmetic, events |
-| Project Portfolio Manager | [Try it](https://rishiexpo.github.io/portfolio/projects/portfolio-manager/) | [Code](projects/portfolio-manager/) | CRUD, filtering, local storage |
-| Expense Tracker | [Try it](https://rishiexpo.github.io/portfolio/projects/expense-tracker/) | [Code](projects/expense-tracker/) | Forms, validation, totals, local storage |
-| JavaScript Quiz | [Try it](https://rishiexpo.github.io/portfolio/projects/js-quiz/) | [Code](projects/js-quiz/) | Arrays, DOM updates, state |
+| Calculator | [Try it](https://rishiexpo.me/projects/calculator/) | [Code](projects/calculator/) | Parsing, arithmetic, events |
+| Project Portfolio Manager | [Try it](https://rishiexpo.me/projects/portfolio-manager/) | [Code](projects/portfolio-manager/) | CRUD, filtering, local storage |
+| Expense Tracker | [Try it](https://rishiexpo.me/projects/expense-tracker/) | [Code](projects/expense-tracker/) | Forms, validation, totals, local storage |
+| JavaScript Quiz | [Try it](https://rishiexpo.me/projects/js-quiz/) | [Code](projects/js-quiz/) | Arrays, DOM updates, state |
 
 These AI-assisted starter projects are intended for code review, learning and further development. They run in the browser and do not use a backend or collect personal data.
 

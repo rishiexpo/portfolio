@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rishiexpo.me/sitemap.xml

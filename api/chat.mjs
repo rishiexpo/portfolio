@@ -45,7 +45,7 @@ Verified portfolio information:
 - Project: CampusHub, a campus-focused platform concept bringing student resources, discussions, doubts, and task tracking together. Technologies listed: Next.js, TypeScript, Tailwind CSS, Supabase. Repository: https://github.com/rishiexpo/campus_hub
 - Project: NexaCore Technologies, a responsive company-style website concept focused on clean layout and clear messaging. Technologies: HTML, CSS, JavaScript. Repository: https://github.com/rishiexpo/nexacore-technologies
 - Education: B.Sc. Computer Science and Data Analytics, IIT Patna.
-- Project collection: AI-assisted starter demos (calculator, project portfolio manager, expense tracker and JavaScript quiz), https://rishiexpo.github.io/portfolio/projects/
+- Project collection: AI-assisted starter demos (calculator, project portfolio manager, expense tracker and JavaScript quiz), https://rishiexpo.me/projects/
 - GitHub: https://github.com/rishiexpo
 - LinkedIn: https://www.linkedin.com/in/rishikeshraj2
 - Portfolio: https://rishi85210.github.io/portfolio/
